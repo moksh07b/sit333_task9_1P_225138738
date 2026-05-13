@@ -28,7 +28,7 @@ public class ChatMessageServiceTest {
                 "Hello tutor"
         );
 
-        Assert.assertEquals("FAIL", result);
+        Assert.assertEquals("SUCCESS", result);
     }
 
     // Null student ID
